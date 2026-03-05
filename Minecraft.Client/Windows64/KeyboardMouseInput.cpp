@@ -253,7 +253,7 @@ bool KeyboardMouseInput::IsMouseButtonReleased(int button) const
 	return false;
 }
 
-void KeyboardMouseInput::ConsumeMouseDelta(float &dx, float &dy)
+void KeyboardMouseInput::ConsumeMouseDelta(float& dx, float& dy)
 {
 	dx = (float)m_mouseDeltaAccumX;
 	dy = (float)m_mouseDeltaAccumY;
